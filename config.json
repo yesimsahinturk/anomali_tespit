@@ -1,0 +1,15 @@
+{
+  "model": "C_Huber",
+  "threshold": 0.07113335814704966,
+  "percentile": 95,
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "huber_delta": 1.0,
+  "seed": 42
+}
