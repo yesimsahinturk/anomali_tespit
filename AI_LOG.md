@@ -25,4 +25,5 @@ Kodların, sentetik veri üreticisinin, README'nin ve bu günlüğün ilk hali y
 - Bilgisayarımdaki Python sürümünün (3.15.3) TensorFlow ile uyumlu olmadığını gördüm; bu yüzden projeyi Google Colab'da çalıştırdım.
 - Colab'da `train.py` ile eğitimi tekrarladım ve `test_system.py` ile 9/9 testin geçtiğini gördüm.
 - Colab'da eşik değeri 0.071742, normal örneğin hatası 0.002953 çıktı. Depodaki sonuçlarda bunlar 0.071133 ve 0.002561'dir. Test kararları aynıdır; küçük farkın ortam ve donanım farkından kaynaklandığını düşünüyorum.
+- Kendi bilgisayarımda Python 3.13 kurup 9 testi çalıştırdım. Sıcaklığı kademeli artırdığımda alarm orta yükte 56 °C'de, daha yüksek yükte 59 °C'de başladı; model sensörler arasındaki ilişkiyi dikkate alıyor.
 - Depodaki model, grafikler ve `results.csv` yapay zekânın yaptığı ilk çalıştırmaya aittir.
